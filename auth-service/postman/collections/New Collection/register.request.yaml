@@ -1,0 +1,15 @@
+$kind: http-request
+name: register
+description: ""
+url: "{{Domain}}/register"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\" : \"ruby\",\r
+
+    \    \"password\" : \"deeby2\"\r
+
+    }"
+order: 488832104588419

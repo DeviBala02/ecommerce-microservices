@@ -1,0 +1,9 @@
+$kind: collection
+name: New Collection
+variables:
+  - key: bearer_token_0h73
+    secret: true
+    disabled: false
+  - key: json_web_token_0gzd
+    secret: true
+    disabled: false
