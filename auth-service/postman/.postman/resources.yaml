@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 0de983ca-a669-4837-82ba-061b775504ba
+
+localResources:
+  environments:
+    - ../environments/ECOM.environment.yaml
