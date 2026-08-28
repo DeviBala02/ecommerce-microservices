@@ -59,8 +59,8 @@ Starts MySQL (auto-creates `order_db`, `inventory_db`, `auth_db`), Zookeeper, Ka
 
 Each is a fully independent Spring Boot app - 
 
-1. `discovery-service` -> port **8761** - start this first, everything else registers with it
-2. `api-gateway` -> port **8080** - the only port your client/Postman should ever call
+1. `discovery-service` -> port **8761**
+2. `api-gateway` -> port **8080** 
 3. `auth-service` -> port 8084
 4. `order-service` -> port 8081
 5. `inventory-service` -> port 8082
